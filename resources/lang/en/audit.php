@@ -1,0 +1,21 @@
+<?php
+return [
+    'title' => 'Audit Logs',
+    'subtitle' => 'System Activity & Compliance Trail',
+    'event' => 'Event',
+    'user' => 'User',
+    'module' => 'Module',
+    'action' => 'Action',
+    'ip_address' => 'IP Address',
+    'timestamp' => 'Timestamp',
+    'details' => 'Details',
+    'export_logs' => 'Export Logs',
+    'filter_logs' => 'Filter Logs',
+    'event_created' => 'Created',
+    'event_updated' => 'Updated',
+    'event_deleted' => 'Deleted',
+    'event_login' => 'Login',
+    'event_logout' => 'Logout',
+    'event_approved' => 'Approved',
+    'event_rejected' => 'Rejected',
+];

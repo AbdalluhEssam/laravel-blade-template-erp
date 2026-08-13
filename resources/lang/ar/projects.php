@@ -1,0 +1,22 @@
+<?php
+return [
+    'title' => 'Projects',
+    'subtitle' => 'Project & Task Management',
+    'projects' => 'Projects',
+    'tasks' => 'Tasks',
+    'milestones' => 'Milestones',
+    'timesheets' => 'Timesheets',
+    'new_project' => 'New Project',
+    'add_task' => 'Add Task',
+    'project_name' => 'Project Name',
+    'client' => 'Client',
+    'start_date' => 'Start Date',
+    'end_date' => 'End Date',
+    'budget' => 'Budget',
+    'progress' => 'Progress',
+    'team' => 'Team',
+    'total_projects' => 'Total Projects',
+    'active_projects' => 'Active Projects',
+    'completed_projects' => 'Completed Projects',
+    'overdue' => 'Overdue',
+];

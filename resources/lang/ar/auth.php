@@ -1,0 +1,23 @@
+<?php
+return [
+    'login' => 'تسجيل الدخول',
+    'logout' => 'تسجيل الخروج',
+    'register' => 'إنشاء حساب',
+    'email' => 'البريد الإلكتروني',
+    'password' => 'كلمة المرور',
+    'confirm_password' => 'تأكيد كلمة المرور',
+    'remember_me' => 'تذكرني',
+    'forgot_password' => 'نسيت كلمة المرور؟',
+    'reset_password' => 'إعادة تعيين كلمة المرور',
+    'name' => 'الاسم الكامل',
+    'already_registered' => 'لديك حساب بالفعل؟',
+    'dont_have_account' => 'ليس لديك حساب؟',
+    'sign_in' => 'تسجيل الدخول',
+    'sign_up' => 'إنشاء حساب',
+    'sign_in_subtitle' => 'سجّل دخولك إلى منصة SG',
+    'sign_up_subtitle' => 'أنشئ حسابك في منصة SG',
+    'send_reset_link' => 'إرسال رابط إعادة التعيين',
+    'invalid_credentials' => 'بيانات الاعتماد غير صحيحة. يرجى المحاولة مرة أخرى.',
+    'account_disabled' => 'حسابك معطّل. تواصل مع المسؤول.',
+    'session_expired' => 'انتهت صلاحية جلستك. يرجى تسجيل الدخول مجدداً.',
+];

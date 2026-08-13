@@ -1,0 +1,23 @@
+<?php
+return [
+    'title' => 'CRM',
+    'subtitle' => 'Customer Relationship Management',
+    'customers' => 'Customers',
+    'leads' => 'Leads',
+    'contacts' => 'Contacts',
+    'opportunities' => 'Opportunities',
+    'add_customer' => 'Add Customer',
+    'add_lead' => 'Add Lead',
+    'customer_name' => 'Customer Name',
+    'email' => 'Email',
+    'phone' => 'Phone',
+    'company' => 'Company',
+    'status' => 'Status',
+    'last_contact' => 'Last Contact',
+    'deal_value' => 'Deal Value',
+    'pipeline' => 'Pipeline',
+    'conversion_rate' => 'Conversion Rate',
+    'total_customers' => 'Total Customers',
+    'new_leads' => 'New Leads',
+    'active_deals' => 'Active Deals',
+];

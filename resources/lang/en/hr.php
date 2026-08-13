@@ -1,0 +1,21 @@
+<?php
+return [
+    'title' => 'Human Resources',
+    'subtitle' => 'HR & Employee Management',
+    'employees' => 'Employees',
+    'departments' => 'Departments',
+    'payroll' => 'Payroll',
+    'attendance' => 'Attendance',
+    'leaves' => 'Leave Management',
+    'add_employee' => 'Add Employee',
+    'employee_name' => 'Employee Name',
+    'position' => 'Position',
+    'department' => 'Department',
+    'join_date' => 'Join Date',
+    'salary' => 'Salary',
+    'contract_type' => 'Contract Type',
+    'total_employees' => 'Total Employees',
+    'on_leave' => 'On Leave',
+    'new_hires' => 'New Hires',
+    'attrition_rate' => 'Attrition Rate',
+];

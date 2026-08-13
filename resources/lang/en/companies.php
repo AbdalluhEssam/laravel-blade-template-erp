@@ -1,0 +1,20 @@
+<?php
+return [
+    'title' => 'Companies',
+    'subtitle' => 'Group Company Management',
+    'add_company' => 'Add Company',
+    'company_name' => 'Company Name',
+    'legal_name' => 'Legal Name',
+    'cr_number' => 'CR Number',
+    'country' => 'Country',
+    'currency' => 'Currency',
+    'status' => 'Status',
+    'type' => 'Company Type',
+    'switch_company' => 'Switch Company',
+    'current_company' => 'Current Company',
+    'total_companies' => 'Total Companies',
+    'active_companies' => 'Active Companies',
+    'holding' => 'Holding Company',
+    'subsidiary' => 'Subsidiary',
+    'branch' => 'Branch',
+];

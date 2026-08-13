@@ -1,0 +1,21 @@
+<?php
+return [
+    'title' => 'Accounting',
+    'subtitle' => 'Financial Management & Reporting',
+    'chart_of_accounts' => 'Chart of Accounts',
+    'journal_entries' => 'Journal Entries',
+    'trial_balance' => 'Trial Balance',
+    'balance_sheet' => 'Balance Sheet',
+    'income_statement' => 'Income Statement',
+    'cash_flow' => 'Cash Flow',
+    'new_entry' => 'New Journal Entry',
+    'account_name' => 'Account Name',
+    'account_code' => 'Account Code',
+    'debit' => 'Debit',
+    'credit' => 'Credit',
+    'balance' => 'Balance',
+    'fiscal_year' => 'Fiscal Year',
+    'total_assets' => 'Total Assets',
+    'total_liabilities' => 'Total Liabilities',
+    'net_profit' => 'Net Profit',
+];

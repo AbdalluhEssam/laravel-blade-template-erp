@@ -1,0 +1,21 @@
+<?php
+return [
+    'title' => 'Reports',
+    'subtitle' => 'Business Intelligence & Reporting',
+    'financial_reports' => 'Financial Reports',
+    'sales_reports' => 'Sales Reports',
+    'inventory_reports' => 'Inventory Reports',
+    'hr_reports' => 'HR Reports',
+    'generate_report' => 'Generate Report',
+    'export_pdf' => 'Export PDF',
+    'export_excel' => 'Export Excel',
+    'date_range' => 'Date Range',
+    'from_date' => 'From Date',
+    'to_date' => 'To Date',
+    'report_type' => 'Report Type',
+    'preview' => 'Preview',
+    'scheduled_reports' => 'Scheduled Reports',
+    'report_name' => 'Report Name',
+    'frequency' => 'Frequency',
+    'last_run' => 'Last Run',
+];

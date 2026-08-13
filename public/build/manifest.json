@@ -1,0 +1,13 @@
+{
+  "resources/css/sg-platform/app.css": {
+    "file": "assets/app-s1S8M_jS.css",
+    "src": "resources/css/sg-platform/app.css",
+    "isEntry": true
+  },
+  "resources/js/sg-platform/app.js": {
+    "file": "assets/app-COJUP_O6.js",
+    "name": "app",
+    "src": "resources/js/sg-platform/app.js",
+    "isEntry": true
+  }
+}

@@ -1,0 +1,21 @@
+<?php
+return [
+    'title' => 'Roles & Permissions',
+    'subtitle' => 'Access Control Management',
+    'add_role' => 'Add Role',
+    'role_name' => 'Role Name',
+    'permissions' => 'Permissions',
+    'users_count' => 'Users',
+    'super_admin' => 'Super Admin',
+    'admin' => 'Administrator',
+    'manager' => 'Manager',
+    'accountant' => 'Accountant',
+    'sales_rep' => 'Sales Representative',
+    'hr_officer' => 'HR Officer',
+    'viewer' => 'Viewer',
+    'module' => 'Module',
+    'read' => 'Read',
+    'write' => 'Write',
+    'delete' => 'Delete',
+    'approve' => 'Approve',
+];

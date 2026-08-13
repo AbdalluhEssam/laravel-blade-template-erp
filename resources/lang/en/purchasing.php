@@ -1,0 +1,21 @@
+<?php
+return [
+    'title' => 'Purchasing',
+    'subtitle' => 'Procurement & Purchase Management',
+    'purchase_orders' => 'Purchase Orders',
+    'vendors' => 'Vendors',
+    'rfqs' => 'Requests for Quotation',
+    'new_po' => 'New Purchase Order',
+    'add_vendor' => 'Add Vendor',
+    'po_number' => 'PO Number',
+    'vendor' => 'Vendor',
+    'order_date' => 'Order Date',
+    'expected_date' => 'Expected Date',
+    'amount' => 'Amount',
+    'received' => 'Received',
+    'pending' => 'Pending',
+    'cancelled' => 'Cancelled',
+    'total_orders' => 'Total Orders',
+    'pending_delivery' => 'Pending Delivery',
+    'this_month_spend' => 'This Month Spend',
+];

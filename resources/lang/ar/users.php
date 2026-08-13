@@ -1,0 +1,20 @@
+<?php
+return [
+    'title' => 'Users',
+    'subtitle' => 'User Management',
+    'add_user' => 'Add User',
+    'invite_user' => 'Invite User',
+    'username' => 'Username',
+    'full_name' => 'Full Name',
+    'email' => 'Email',
+    'role' => 'Role',
+    'status' => 'Status',
+    'last_login' => 'Last Login',
+    'joined' => 'Joined',
+    'admin_user' => 'Admin User',
+    'profile' => 'Profile',
+    'total_users' => 'Total Users',
+    'active_users' => 'Active Users',
+    'pending_users' => 'Pending Invitations',
+    'superadmin' => 'Super Admin',
+];
